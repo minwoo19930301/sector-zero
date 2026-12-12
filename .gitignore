@@ -1,0 +1,19 @@
+# Only the browser game and its build/test tools are public.
+/*
+!/.gitignore
+!/README.md
+!/package.json
+!/package-lock.json
+!/src/
+!/Play/
+!/Tools/
+/Tools/*
+!/Tools/bundle.py
+!/Tools/lap.js
+!/Tools/serve.py
+!/Tools/test.mjs
+!/Tools/replay.mjs
+!/Tools/offline.mjs
+!/Tools/publish.sh
+.DS_Store
+**/__pycache__/

@@ -1,0 +1,19 @@
+{
+  "name": "sector-zero",
+  "version": "1.0.0",
+  "description": "Sector Zero · Spielberg time trial",
+  "scripts": {
+    "test": "node Tools/lap.js",
+    "build": "esbuild src/main.js --bundle --minify --outfile=Play/game.js --legal-comments=eof",
+    "start": "python3 Tools/serve.py",
+    "pack:offline": "npm run build && python3 Tools/bundle.py",
+    "test:drive": "node Tools/test.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.0",
+    "three": "^0.180.0"
+  },
+  "private": true
+}
